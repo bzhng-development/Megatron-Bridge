@@ -25,7 +25,7 @@ The submodule is NVIDIA's Megatron-LM at `935fd60fc6234ab98c92437e20f91296e3be5e
 
 ## Tests
 
-Run in the image `radixark/miles@sha256:7326cfb11559ab62ee79cd66cf8a3ddfaa022b824c885a91902e181937ca518d` with the `PYTHONPATH` above:
+Run in the image `radixark/miles@sha256:c6039da3211f20743ac41834b31a2b37050011749c0076daaf46acc6dc37e828` with the `PYTHONPATH` above:
 
 ```bash test
 cd bridge
